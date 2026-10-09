@@ -1,34 +1,138 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Álvaro Méndez Rodríguez de Tembleque — Physics of Data, University of Padova" src="assets/header-light.svg" width="100%">
+</picture>
 
-<h1 align="center">Hi 👋, I'm Álvaro Méndez</h1>
-<h3 align="center">A physics students who loves to learn new thinks</h3>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=phyamr&label=Profile%20views&color=0e75b6&style=flat" alt="phyamr" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=phyamr" alt="phyamr" /></a> </p>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p>
+  <a href="mailto:alvaromendezrt@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-alvaromendezrt%40gmail.com-a8452c?style=flat-square&logo=gmail&logoColor=white&labelColor=1f2328"></a>
+  <a href="https://www.linkedin.com/in/%C3%A1lvaro-m%C3%A9ndez-rodr%C3%ADguez-de-tembleque-82472a286/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-profile-a8452c?style=flat-square&labelColor=1f2328&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAzLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1eiIvPjwvc3ZnPg=="></a>
+  <a href="cv.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-PDF-a8452c?style=flat-square&logo=latex&logoColor=white&labelColor=1f2328"></a>
+  <a href="https://phyamr.github.io/PoDMasternotes/"><img alt="Course notes" src="https://img.shields.io/badge/Course_notes-website-a8452c?style=flat-square&logo=quarto&logoColor=white&labelColor=1f2328"></a>
 </p>
-<img align="right" alt="Sun" width="250" src="https://bestanimations.com/media/sun/2013093947amazing-solar-sun-closeup.gif">
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+## Research
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=phyamr&show_icons=true&locale=en&layout=compact" alt="phyamr" /></p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=phyamr&" alt="phyamr" /></p>
+<sub>RESEARCH INTERNSHIP · UAM · 2025</sub>
 
-## Who am I?
-I am a physics student and have recently developed a great interest in data science, data analysis and of course physics. I really like physics, but also the idea of extracting hidden information in data that, although it is there, not everyone can see.
+#### [Is ΛCDM compatible with the observed CMB correlation function?](https://github.com/PhyAMR/CMB)
 
-## What you will see?
-Since I study physics I will post here a veriety of projects (all of them related to physics or work with data; sometimes both):
+Tests ΛCDM against Planck 2018 data through the angular correlation function of
+the CMB temperature. Three statistics are combined with the Aggregated Cauchy
+Association Test to control the look-elsewhere effect and compared with 1000
+simulated ΛCDM skies. The observed sky is less correlated than predicted at all
+angular scales, at mild significance.
 
-* [ ] Physics simulatons
-* [ ] Quantum computing
-* [ ] Data Science/Analysis
-* [ ] Machine learning (and everything that surround this concept)
+<sub>📄 Manuscript in preparation with Y. Ascasibar</sub>
 
-**Since the profile is new (and I'm new into programming), I will change this part when I do a project or learn new things**
+`Python` `healpy` `CAMB` `GetDist` `Monte Carlo`
 
-> What your brain is aware of is what you perceive; if you're not mindful of the world, think about how much you might be missing.
-<!--
+</td>
+<td width="50%" valign="top">
+
+<sub>BSC THESIS · UCM · 2025</sub>
+
+#### [Galaxy scaling relations with symbolic regression](https://github.com/PhyAMR/TFG)
+
+Searches the CANDELS catalogues for structural relations of galaxies at cosmic
+noon. Symbolic regression recovers known relations such as stellar
+mass–star formation rate and mass–metallicity, and proposes new candidate
+expressions ranked by goodness of fit.
+
+`Python` `PySR` `astropy`
+
+</td>
+</tr>
+</table>
+
+## Master's projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<sub>LAB. OF COMPUTATIONAL PHYSICS B</sub>
+
+#### [Neutrino oscillations with ML](https://github.com/PhyAMR/Neutrions)
+
+Selects inverse beta decay events from a background-dominated sample, then fits
+oscillation parameters from the reconstructed energy spectrum.
+
+`scikit-learn` `XGBoost` `TensorFlow`
+
+</td>
+<td width="50%" valign="top">
+
+<sub>MANAGEMENT AND ANALYSIS OF PHYSICS DATASETS B</sub>
+
+#### [Streaming pipeline for the QUAX axion search](https://github.com/PhyAMR/MAPDB_Project)
+
+Quasi real-time processing and live monitoring of the detector's I/Q data
+streams (16 MB/s).
+
+`Kafka` `Dask` `Docker`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<sub>LAB. OF COMPUTATIONAL PHYSICS B</sub>
+
+#### [CNNs for multichannel time series](https://github.com/PhyAMR/LCPB_report)
+
+Compares 1D, multi-branch 1D and 2D networks as a function of signal-to-noise
+ratio; 98.8% validation accuracy.
+
+`Keras` `hyperparameter tuning`
+
+</td>
+<td width="50%" valign="top">
+
+<sub>LAB. OF COMPUTATIONAL PHYSICS A</sub>
+
+#### [Hierarchical black hole mergers](https://github.com/PhyAMR/LCP_projects_Y8/tree/Group17)
+
+Binary black hole merger catalogues in young, globular and nuclear star
+clusters.
+
+`Python` `pandas`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<sub>ADVANCED STATISTICS FOR PHYSICS ANALYSIS</sub>
+
+#### [Bayesian modelling of atmospheric CO₂](https://github.com/PhyAMR/ASPA_Project)
+
+Linear versus accelerating growth of anthropogenic CO₂, compared by Bayesian
+model selection.
+
+`R` `Bayesian inference`
+
+</td>
+<td width="50%" valign="top">
+
+<sub>QUANTUM INFORMATION WITH ATOMS AND PHOTONS</sub>
+
+#### [Cavity blockade](https://github.com/PhyAMR/QIAP_project)
+
+How a single atom in a cavity makes photons interact, in the Jaynes–Cummings
+model.
+
+`Python` `quantum optics`
+
+</td>
+</tr>
+</table>
+
+## Toolkit
+
+<img alt="Python, R, C++, LaTeX, Bash, scikit-learn, TensorFlow, Kafka, Docker, Git, Linux" src="https://skillicons.dev/icons?i=py,r,cpp,latex,bash,sklearn,tensorflow,kafka,docker,git,linux&perline=11">
+
+<sub>Also: NumPy · SciPy · pandas · XGBoost · astropy · healpy · CAMB · GetDist · PySR · Dask · Quarto · Jupyter</sub>
