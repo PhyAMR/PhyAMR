@@ -68,12 +68,14 @@ oscillation parameters from the reconstructed energy spectrum.
 
 <sub>MANAGEMENT AND ANALYSIS OF PHYSICS DATASETS B</sub>
 
-#### [Streaming pipeline for the QUAX axion search](https://github.com/PhyAMR/MAPDB_Project)
+#### Distributed k-means‖ on a Spark cluster
 
-Quasi real-time processing and live monitoring of the detector's I/Q data
-streams (16 MB/s).
+Scalable k-means++ initialisation and Lloyd's iterations written from the
+paper in PySpark, without MLlib, on a CloudVeneto VM cluster. Validated against
+scikit-learn and MLlib, benchmarked over partitions and executors. Group
+project, in progress.
 
-`Kafka` `Dask` `Docker`
+`PySpark` `CloudVeneto` `Docker`
 
 </td>
 </tr>
