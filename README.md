@@ -68,7 +68,7 @@ oscillation parameters from the reconstructed energy spectrum.
 
 <sub>MANAGEMENT AND ANALYSIS OF PHYSICS DATASETS B</sub>
 
-#### Distributed k-means‖ on a Spark cluster
+#### [Distributed k-means‖ on a Spark cluster](https://github.com/PhyAMR/MAPD-B-PROJECT)
 
 Scalable k-means++ initialisation and Lloyd's iterations written from the
 paper in PySpark, without MLlib, on a CloudVeneto VM cluster. Validated against
